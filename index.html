@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Generator - Create Your Professional CV</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h1>Create Your Professional CV</h1>
+    <p class="form-subtitle">Fill in your details below to generate your CV</p>
+
+    <form action="index.php" method="POST" enctype="multipart/form-data" class="cv-form">
+        
+        <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+            <label for="about">About Me</label>
+            <textarea id="about" name="about" placeholder="Tell us about yourself..." rows="4"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="education">Education</label>
+            <textarea id="education" name="education" placeholder="List your educational background (one per line)" rows="4"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="experience">Academic Experience</label>
+            <textarea id="experience" name="experience" placeholder="Describe your academic experience (one per line)" rows="4"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="soft_skills">Soft Skills</label>
+            <input type="text" id="soft_skills" name="soft_skills" placeholder="e.g., Communication, Leadership, Team Work">
+        </div>
+
+        <div class="form-group">
+            <label for="technical_skills">Technical Skills *</label>
+            <input type="text" id="technical_skills" name="technical_skills" placeholder="e.g., JavaScript, PHP, HTML, CSS" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 212 9999 999">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="address">Address</label>
+            <input type="text" id="address" name="address" placeholder="City, Country">
+        </div>
+
+
+        <div class="form-group">
+            <label for="photo">Upload Photo</label>
+            <input type="file" id="photo" name="photo" accept="image/*" class="file-input">
+            <p class="form-help">Upload a professional photo (JPG, PNG, GIF)</p>
+        </div>
+
+        <button type="submit" class="submit-btn">Generate CV</button>
+    </form>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
